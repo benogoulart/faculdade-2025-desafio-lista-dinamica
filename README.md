@@ -1,29 +1,56 @@
-# 📚 Desafio - Lista Dinâmica em Java
+<p align="center">
+  <strong>faculdade-2025-desafio-lista-dinamica</strong>
+</p>
 
-Este repositório contém a resolução do desafio da disciplina **Linguagem de Programação (SPTech, 2025/2)**, cujo objetivo é implementar uma lista dinâmica semelhante ao `ArrayList` em Java.
+<p align="center">
+  <sub>Desafio de lista dinamica em Java - 2025.</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Ano-2025-1F6FEB?style=flat" alt="Ano: 2025">
+  <img src="https://img.shields.io/badge/Status-Ativo-2EA043?style=flat" alt="Status: Ativo">
+</p>
+
+<p align="center">
+  <a href="#sobre">Sobre</a> •
+  <a href="#tecnologias">Tecnologias</a> •
+  <a href="#como-executar">Como executar</a> •
+  <a href="#estrutura">Estrutura</a> •
+  <a href="#contexto">Contexto</a>
+</p>
 
 ---
 
-## 🔎 O que é um ArrayList?
+## Sobre
 
-Um **ArrayList** é uma lista baseada em array redimensionável.  
-Ele mantém a ordem de inserção, permite elementos duplicados e também valores `null`.
+Desafio de implementacao de lista dinamica em Java.
 
-**Principais características:**
-- Acesso por índice
-- Inserção no fim
-- Inserções/remoções no meio exigem deslocamentos (shifts)
-- Diferença entre **capacidade** (tamanho do array interno) e **tamanho lógico** (quantidade de elementos armazenados)
-- Crescimento automático do array interno quando cheio (neste desafio, capacidade cresce em 1.5x)
+## Tecnologias
 
----
+| Tecnologia | Detalhe |
+|---|---|
+| Java | Linguagem/stack principal |
+| Faculdade | Instituição / disciplina |
+| 2025 | Ano |
 
-## 🛠️ Estrutura da Lista
+## Como executar
 
-- Armazena elementos em um array interno de `String` chamado `elements`
-- Número de posições ocupadas controlado por `numElements`
-- Capacidade inicial: **10**
-- Crescimento da capacidade:  
-  ```java
-  novoTamanho = tamanhoAntigo + (tamanhoAntigo >> 1);
-  // equivalente a tamanhoAntigo * 1.5
+```bash
+Compile e execute com `javac`/`java` (ou pela IDE).
+```
+
+## Estrutura
+
+Codigo-fonte Java do desafio.
+
+## Contexto
+
+- **Instituição:** Faculdade
+- **Ano:** 2025
+- **Tipo:** Projeto escolar / exercício
+- **Repositório original:** `Desafio-Lista_Dinamica`
+
+## Licença
+
+Este repositório está sob a licença [MIT](LICENSE).
